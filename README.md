@@ -1,4 +1,4 @@
-# Motorvouch
+# Motorvouch: car evaluation with a decision model
 
 Predicts whether a buyer would accept a car from six ratings: price, running costs, doors, seats, boot and safety.
 
