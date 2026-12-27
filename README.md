@@ -26,6 +26,12 @@ pip install -r requirements.txt
 python motorvouch.py
 ```
 
+## Test it
+
+```bash
+python -m unittest
+```
+
 ## Limits
 
 The data is the public [UCI Car Evaluation set](https://archive.ics.uci.edu/dataset/19/car+evaluation). It lists every combination of the six ratings, judged by a fixed set of rules, so the tree is mostly recovering those rules. Real buyers would be harder to predict.
